@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Learn about our mission to revolutionize off-road adventures with eco-friendly electric ATV 4 wheelers. Discover our story and commitment to quality.">
+    <meta name="keywords" content="electric ATV company, about us, electric vehicle mission, eco-friendly transportation">
+    <title>About Us - Electric ATV 4 Wheelers | Our Story & Mission</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <header>
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <h1>⚡ Electric ATV</h1>
+                </div>
+                <ul class="nav-menu">
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="about.html" class="active">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                    <li><a href="privacy.html">Privacy Policy</a></li>
+                </ul>
+                <div class="burger">
+                    <span></span>
+                    <span></span>
+                    <span></span>
+                </div>
+            </div>
+        </nav>
+    </header>
+
+    <main>
+        <section class="page-header">
+            <div class="container">
+                <h1>About Us</h1>
+            </div>
+        </section>
+
+        <section class="content-section">
+            <div class="container">
+                <h2>Our Story</h2>
+                <p>Welcome to the future of off-road adventure. We are passionate pioneers in the electric ATV industry, dedicated to transforming outdoor recreation through innovative, sustainable technology. Our journey began with a simple vision: to create high-performance all-terrain vehicles that deliver thrilling experiences without compromising our planet's future.</p>
+                
+                <p>Founded by outdoor enthusiasts and environmental advocates, our company emerged from the belief that adventure and sustainability can coexist. We recognized the growing need for eco-friendly alternatives in the recreational vehicle market and set out to design electric ATVs that would exceed expectations in both performance and environmental responsibility.</p>
+
+                <h2>Our Mission</h2>
+                <p>Our mission is to lead the electric ATV revolution by providing premium, eco-friendly 4 wheelers that combine cutting-edge technology with exceptional performance. We strive to make outdoor adventures accessible to everyone while protecting the natural environments we all love to explore.</p>
+
+                <h2>What Sets Us Apart</h2>
+                <p>We are committed to excellence in every aspect of our business:</p>
+                <ul>
+                    <li><strong>Innovation:</strong> We continuously invest in research and development to bring you the most advanced electric ATV technology available.</li>
+                    <li><strong>Quality:</strong> Every vehicle we offer meets the highest standards of durability, safety, and performance.</li>
+                    <li><strong>Sustainability:</strong> Our electric ATVs produce zero emissions, helping to preserve the trails and territories we explore.</li>
+                    <li><strong>Customer Focus:</strong> We prioritize your satisfaction with responsive support, comprehensive warranties, and expert guidance.</li>
+                    <li><strong>Community:</strong> We foster a community of riders who share our passion for adventure and environmental stewardship.</li>
+                </ul>
+
+                <h2>Our Commitment to the Environment</h2>
+                <p>Environmental responsibility is at the core of everything we do. By choosing electric power over traditional gasoline engines, we're helping to reduce carbon emissions, minimize noise pollution, and protect wildlife habitats. Our ATVs allow you to enjoy nature without disturbing it, ensuring that future generations can experience the same pristine landscapes we cherish today.</p>
+
+                <h2>Quality and Safety</h2>
+                <p>Safety is our top priority. All our electric ATV 4 wheelers undergo rigorous testing to ensure they meet or exceed industry safety standards. We incorporate advanced features such as speed limiters, reliable braking systems, and robust construction to provide peace of mind for riders of all ages and skill levels.</p>
+
+                <h2>Join the Electric Revolution</h2>
+                <p>Whether you're a seasoned off-road enthusiast or introducing your family to the joy of ATV riding, we're here to support your journey. Discover how our electric 4 wheelers are redefining outdoor adventure, one emission-free ride at a time.</p>
+
+                <div style="text-align: center; margin-top: 3rem;">
+                    <a href="https://carzonetoys.com/our-collection/atv-4-wheeler" class="cta-button" target="_blank" rel="noopener noreferrer">carzone electric ATV</a>
+                </div>
+            </div>
+        </section>
+    </main>
+
+    <footer>
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-section">
+                    <h3>Electric ATV</h3>
+                    <p>Your trusted source for premium electric all-terrain vehicles.</p>
+                </div>
+                <div class="footer-section">
+                    <h4>Quick Links</h4>
+                    <ul>
+                        <li><a href="index.html">Home</a></li>
+                        <li><a href="about.html">About Us</a></li>
+                        <li><a href="contact.html">Contact</a></li>
+                        <li><a href="privacy.html">Privacy Policy</a></li>
+                    </ul>
+                </div>
+                <div class="footer-section">
+                    <h4>Connect With Us</h4>
+                    <p>Follow us for the latest updates on electric ATV technology and special offers.</p>
+                </div>
+            </div>
+            <div class="footer-bottom">
+                <p>&copy; 2024 Electric ATV. All rights reserved.</p>
+            </div>
+        </div>
+    </footer>
+
+    <script>
+        const burger = document.querySelector('.burger');
+        const navMenu = document.querySelector('.nav-menu');
+
+        burger.addEventListener('click', () => {
+            burger.classList.toggle('active');
+            navMenu.classList.toggle('active');
+        });
+
+        document.querySelectorAll('.nav-menu a').forEach(link => {
+            link.addEventListener('click', () => {
+                burger.classList.remove('active');
+                navMenu.classList.remove('active');
+            });
+        });
+    </script>
+</body>
+</html>
